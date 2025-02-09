@@ -1,0 +1,6 @@
+master.md
+scrapnotes.md
+logs/
+.pytest_cache/
+__pycache__/
+docs/
